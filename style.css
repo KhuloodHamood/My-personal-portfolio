@@ -1,0 +1,137 @@
+body {
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #333;
+}
+
+nav {
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+h1 {
+  color: #444;
+  text-align: center;
+  margin-top: 20px;
+}
+
+main {
+  padding: 20px;
+  min-height: 60vh;
+}
+
+p {
+  text-align: center;
+  margin: 8px 0;
+}
+
+img {
+  display: block;
+  margin: 10px auto;
+  width: 210px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+video {
+  display: block;
+  margin: 10px auto;
+  max-width: 70%;
+  animation: fadeIn 1.8s ease-in-out;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 80%;
+  animation: slideIn 1.2s ease;
+}
+
+th, td {
+  border: 1px solid #333;
+  padding: 8px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #333;
+  color: white;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+nav a:hover {
+  color: #FFD700;
+  transition: color 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  table {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  img {
+    width: 60%;
+  }
+
+  main {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    padding: 8px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  img {
+    width: 80%;
+  }
+
+  textarea, input[type="text"], input[type="email"] {
+    width: 90%;
+  }
+}
